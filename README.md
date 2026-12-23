@@ -61,3 +61,9 @@ charge builds — then release the steer to fire the boost.
 - `vendor/` — placeholder for the bounty kit file `makefun-game.ts`,
   fetched separately; the game does not depend on it.
 - All names, art, track and items are original. MIT licensed (see `LICENSE`).
+
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Dalao521/turbo-tumble-kart/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Dalao521/turbo-tumble-kart/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
+Entry for the [make.fun bounty](https://make.fun/bounty/best-kart-racer-game-20261222-1600).
